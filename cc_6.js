@@ -19,3 +19,14 @@ class Manager extends Employee {
     }
 }
 
+const employees = [
+    new Employee("John", "Plumbing"),
+    new Employee("Paul","Garden"),
+    new Employee("Killian", "Sport")
+];
+
+const managers = [
+    new Manager("Rich", "Kitchen",2),
+    new Manager("Patrick","Stone", 4),
+    new Manager("George", "Animal", 3)
+];
