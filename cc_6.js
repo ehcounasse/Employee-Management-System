@@ -4,7 +4,18 @@ class Employee {
      this.department = department
     }
     describe(){
-        console.log(`${this.name} works in the ${this.department} department`)
+       return (`${this.name} works in the ${this.department} department`)
     }
 
 }
+
+class Manager extends Employee {
+    constructor(name, department, teamSize) {
+        super(name, department)
+            this.teamSize = teamSize
+    }
+    describe() {
+        return (`${this.name} works in the ${this.department} department with a ${this.teamSize} people`)
+    }
+}
+
